@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - Bella Beauty Center</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">
+                <i class="bi bi-gem"></i> Bella Beauty
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Anasayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Hakkımızda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Hizmetler</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">İletişim</a></li>
+                    <li class="nav-item"><a class="btn btn-primary ms-lg-3" href="contact.html">Randevu Al</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="display-4 fw-bold">İletişim</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center">
+                            <li class="breadcrumb-item"><a href="index.html">Anasayfa</a></li>
+                            <li class="breadcrumb-item active">İletişim</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Contact Form -->
+                <div class="col-lg-7">
+                    <h2 class="fw-bold mb-4">Randevu Formu</h2>
+                    <form id="contactForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Ad Soyad</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Telefon</label>
+                                <input type="tel" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">E-posta</label>
+                                <input type="email" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Hizmet Seçimi</label>
+                                <select class="form-select" required>
+                                    <option value="">Seçiniz...</option>
+                                    <option>Cilt Bakımı</option>
+                                    <option>Saç Bakımı</option>
+                                    <option>Masaj & SPA</option>
+                                    <option>Makyaj</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Tarih</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Saat</label>
+                                <input type="time" class="form-control" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Mesajınız</label>
+                                <textarea class="form-control" rows="4"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary btn-lg">Randevu Oluştur</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-5">
+                    <h2 class="fw-bold mb-4">İletişim Bilgileri</h2>
+                    <div class="contact-info-card mb-4">
+                        <div class="d-flex align-items-start mb-4">
+                            <div class="contact-icon me-3">
+                                <i class="bi bi-geo-alt-fill"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold">Adres</h5>
+                                <p class="text-muted mb-0">Nişantaşı Mahallesi, Güzellik Sokak No:123<br>Şişli, İstanbul</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start mb-4">
+                            <div class="contact-icon me-3">
+                                <i class="bi bi-telephone-fill"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold">Telefon</h5>
+                                <p class="text-muted mb-0">+90 212 XXX XX XX<br>+90 532 XXX XX XX</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start mb-4">
+                            <div class="contact-icon me-3">
+                                <i class="bi bi-envelope-fill"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold">E-posta</h5>
+                                <p class="text-muted mb-0">info@bellabeauty.com<br>randevu@bellabeauty.com</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start">
+                            <div class="contact-icon me-3">
+                                <i class="bi bi-clock-fill"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold">Çalışma Saatleri</h5>
+                                <p class="text-muted mb-0">Pazartesi - Cumartesi: 09:00 - 20:00<br>Pazar: 10:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card border-0 bg-light p-4">
+                        <h5 class="fw-bold mb-3">Bizi Takip Edin</h5>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="btn btn-primary btn-lg"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="btn btn-primary btn-lg"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="btn btn-primary btn-lg"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="btn btn-primary btn-lg"><i class="bi bi-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="map-placeholder">
+                <i class="bi bi-geo-alt-fill"></i>
+                <p class="mt-3">Harita Konumu</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3"><i class="bi bi-gem"></i> Bella Beauty</h5>
+                    <p class="text-muted">Güzelliğiniz için en iyi hizmeti sunmak bizim tutkumuz.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram fs-5"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter fs-5"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-youtube fs-5"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">Hızlı Linkler</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="footer-link text-decoration-none d-inline-block">Anasayfa</a></li>
+                        <li><a href="about.html" class="footer-link text-decoration-none d-inline-block">Hakkımızda</a></li>
+                        <li><a href="services.html" class="footer-link text-decoration-none d-inline-block">Hizmetler</a></li>
+                        <li><a href="contact.html" class="footer-link text-decoration-none d-inline-block">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3">Hizmetler</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="service-details/skin-care.html" class="footer-link text-decoration-none d-inline-block">Cilt Bakımı</a></li>
+                        <li><a href="service-details/hair-care.html" class="footer-link text-decoration-none d-inline-block">Saç Bakımı</a></li>
+                        <li><a href="service-details/massage.html" class="footer-link text-decoration-none d-inline-block">Masaj & SPA</a></li>
+                        <li><a href="service-details/makeup.html" class="footer-link text-decoration-none d-inline-block">Makyaj</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3">İletişim</h6>
+                    <ul class="list-unstyled footer-contact">
+                        <li><i class="bi bi-geo-alt-fill"></i> İstanbul, Türkiye</li>
+                        <li><i class="bi bi-telephone-fill"></i> +90 212 XXX XX XX</li>
+                        <li><i class="bi bi-envelope-fill"></i> info@bellabeauty.com</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-secondary">
+            <div class="text-center text-white">
+                <p class="mb-0">Created By &copy; 2026 İşletmem Dijital. / Bir Demo Ürünüdür.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
